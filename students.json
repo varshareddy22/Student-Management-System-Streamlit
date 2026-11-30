@@ -1,0 +1,11 @@
+[
+    {
+        "student_id": "101",
+        "name": "Varsha",
+        "age": 21,
+        "course": "MCA",
+        "email": "veliminetivarshareddy@gmail.com",
+        "marks": 85.0,
+        "role": "Student"
+    }
+]
